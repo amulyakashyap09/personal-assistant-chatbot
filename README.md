@@ -41,8 +41,8 @@ the UI (toast + sidebar), emailed to you (`BRIEF_EMAIL_TO`), and saved to `brief
 
 ### 1. Clone and install
 ```bash
-git clone <this-repo-url> exec-assistant
-cd exec-assistant
+git clone git@github.com:amulyakashyap09/personal-assistant-chatbot.git
+cd personal-assistant-chatbot
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
